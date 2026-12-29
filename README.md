@@ -2,7 +2,7 @@
 
 Finds errors in carbon footprint data before it is imported.
 
-## The problem
+## How to use it
 
 A carbon specialist receives a customer's corporate carbon footprint (CCF) file and needs to know quickly what is wrong with it before it goes into the accounting software. This tool reads a CSV file and lists the errors. It does not edit data or track decisions. It runs entirely in the browser: the file is never uploaded.
 
@@ -69,13 +69,3 @@ node --test
 | `app.js` | Interface |
 | `sample-data.js` | Fictional sample |
 | `tests/` | Automated tests and a clean version of the sample |
-
-## Publish on GitHub Pages
-
-1. Sign in at github.com and choose **New repository**. Name it, for example, `ccf-import-check`, set it to **Public**, and do not add a README.
-2. On the new repository's page, click **uploading an existing file**.
-3. Drag in `index.html`, `styles.css`, `parse.js`, `rules.js`, `app.js`, `sample-data.js`, `README.md` and the `tests` folder. Click **Commit changes**.
-4. Open **Settings > Pages**.
-5. Under **Build and deployment**, set Source to **Deploy from a branch**, branch **main**, folder **/ (root)**. Click **Save**.
-6. Wait a minute or two and reload. The address appears at the top of the Pages screen: `https://diegoninor.github.io/ccf-import-check/`.
-7. Open it and check that the sample results appear.
