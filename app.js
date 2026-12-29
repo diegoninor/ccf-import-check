@@ -26,6 +26,7 @@
     $('error-text').textContent = message;
     $('format-choice').hidden = !askFormat;
     $('error').hidden = false;
+    $('empty').hidden = true;
     $('results').hidden = true;
   }
 
@@ -46,6 +47,8 @@
       : 'File: ' + name + ' (read with ' + format + ' number format).';
     render();
     $('results').hidden = false;
+    $('empty').hidden = true;
+    $('summary-title').scrollIntoView({ block: 'start' });
   }
 
   function render() {
@@ -197,5 +200,4 @@
     if (format && pending) analyse(pending.text, pending.name, pending.isSample, format);
   });
 
-  loadSample();
 })();

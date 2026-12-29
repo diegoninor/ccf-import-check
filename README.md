@@ -6,7 +6,7 @@ Finds errors in carbon footprint data before it is imported.
 
 A carbon specialist receives a customer's corporate carbon footprint (CCF) file and needs to know quickly what is wrong with it before it goes into the accounting software. This tool reads a CSV file and lists the errors. It does not edit data or track decisions. It runs entirely in the browser: the file is never uploaded.
 
-The page opens with sample results from a fictional German machine builder, with illustrative emission factors and 12 planted errors.
+The page opens empty and waits for a file. "Load sample data" shows results for a fictional German machine builder, with illustrative emission factors and 12 planted errors.
 
 ## The 8 rules
 
