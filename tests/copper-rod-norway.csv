@@ -1,0 +1,31 @@
+row_id,site,activity_country,description,scope,category,amount,unit,ef_value,ef_unit,ef_source,ef_region,tco2e,verified,verifier,verification_standard,verification_date,note
+1,Drammen,Norway,"Propane, continuous casting furnaces",1,,6800,t,3000,kg CO2e/t,Illustrative national factors,NO,18000,no,,,,
+2,Fredrikstad,Norway,"Propane, annealing and heating",1,,900,t,3000,kg CO2e/t,Illustrative national factors,NO,2700,no,,,,
+3,Drammen,Norway,"Diesel, forklifts",1,,85000,L,2.68,kg CO2e/L,Illustrative national factors,NO,227.8,no,,,,
+4,Fredrikstad,Norway,"Diesel, forklifts",1,,30000,L,2.68,kg CO2e/L,Illustrative national factors,NO,80.4,no,,,,
+5,Drammen,Norway,Purchased electricity,2,location-based,64000,MWh,20,kg CO2e/MWh,Illustrative grid factors,NO,1280,no,,,,
+6,Drammen,Norway,"Purchased electricity, residual mix",2,market-based,64000,MWh,380,kg CO2e/MWh,Illustrative residual mix,NO,24320,yes,Example Assurance (fictional),ISO 14064-3,2026-03-10,
+7,Fredrikstad,Norway,Purchased electricity,2,location-based,18000,MWh,20,kg CO2e/MWh,Illustrative grid factors,NO,360,no,,,,
+8,Fredrikstad,Norway,"Purchased electricity, residual mix",2,market-based,18000,MWh,380,kg CO2e/MWh,Illustrative residual mix,NO,6840,no,,,,
+9,Drammen,Poland,Copper cathode from Poland,3,3.1,90000,t,3400,kg CO2e/t,Illustrative LCA database,PL,306000000,no,,,,
+10,Drammen,Canada,Copper cathode from Canada,3,3.1,40000,t,3100,kg CO2e/t,Illustrative LCA database,CA,124000,no,,,,
+11,Drammen,Germany,Recycled copper scrap,3,3.1,22000,t,350,kg CO2e/t,Illustrative LCA database,DE,7700,no,,,,
+12,Fredrikstad,Norway,Wooden drums and packaging,3,3.1,1900,t,700,kg CO2e/t,Illustrative LCA database,EU,1330,no,,,,
+13,Drammen,Norway,Lubricants and chemicals,3,3.1,260,t,1800,kg CO2e/t,Illustrative LCA database,NO,468,no,,,,
+14,Drammen,Norway,New continuous casting line,3,3.2,3800000,EUR,0.35,kg CO2e/EUR,Illustrative spend factors,NO,1330,no,,,,
+15,Drammen,Norway,Upstream emissions of electricity,3,3.3,82000,MWh,6,kg CO2e/MWh,Illustrative grid factors,NO,492,no,,,,
+16,Drammen,Norway,Upstream emissions of propane,3,3.3,7700,t,600,kg CO2e/t,Illustrative national factors,NO,4620,no,,,,
+17,Drammen,Norway,Inbound sea freight (cathodes),3,3.4,140000000,tkm,0.016,kg CO2e/tkm,Illustrative transport factors,NO,2240,no,,,,
+18,Drammen,Norway,Inbound road freight,3,3.4,22000000,tkm,0.062,kg CO2e/tkm,Illustrative transport factors,NO,1364,no,,,,
+19,Drammen,Norway,Furnace slag and dross,3,3.5,3200,t,80,kg CO2e/t,,NO,256,no,,,,
+20,Drammen,Norway,Employee commuting,3,3.7,1900000,pkm,0.08,kg CO2e/pkm,Illustrative transport factors,NO,152,no,,,,
+21,Fredrikstad,Norway,Employee commuting,3,3.7,620000,pkm,0.08,kg CO2e/pkm,Illustrative transport factors,NO,49.6,no,,,,
+22,Fredrikstad,Norway,"Employee commuting (HR export, second copy)",3,3.7,620000,pkm,0.08,kg CO2e/pkm,Illustrative transport factors,NO,49.6,no,,,,
+23,All,,Upstream leased assets,3,3.8,,,,,,,,,,,,No leased assets outside Scope 1 and 2
+24,Drammen,Norway,Outbound freight paid by the company,3,3.9,96000000,tkm,0.062,kg CO2e/tkm,Illustrative transport factors,NO,5952,no,,,,
+25,Drammen,Germany,Customers drawing and insulating copper rod,3,3.10,118000,t,190,kg CO2e/t,Illustrative LCA database,DE,22420,no,,,,
+26,All,,Use of sold products,3,3.11,,,,,,,,,,,,Copper rod has no direct use-phase emissions
+27,Drammen,Germany,End-of-life treatment of sold products,3,3.12,118000,t,12,kg CO2e/t,Illustrative waste factors,DE,1416,no,,,,
+28,All,,Downstream leased assets,3,3.13,,,,,,,,,,,,The company leases nothing to others
+29,All,,Franchises,3,3.14,,,,,,,,,,,,The company has no franchises
+30,All,,Investments,3,3.15,,,,,,,,,,,,The company holds no investments

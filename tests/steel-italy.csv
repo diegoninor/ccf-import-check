@@ -1,0 +1,32 @@
+row_id,site,activity_country,description,scope,category,amount,unit,ef_value,ef_unit,ef_source,ef_region,tco2e,verified,verifier,verification_standard,verification_date,note
+1,Brescia,Italy,"Natural gas, ladle and furnace heating",1,,9000000,m3,2.02,kg CO2e/m3,Illustrative national factors,IT,18180,yes,Example Assurance (fictional),,2026-04-02,
+2,Bergamo,Italy,"Natural gas, reheating furnace (meter reading in kg)",1,,3300000,kg,2.02,kg CO2e/m3,Illustrative national factors,IT,6666,no,,,,
+3,Brescia,Italy,Graphite electrodes,1,,4800,t,3300,kg CO2e/t,Illustrative process factors,IT,15840,no,,,,
+4,Brescia,Italy,Lime and fluxes,1,,36000,t,700,kg CO2e/t,Illustrative process factors,IT,25200,no,,,,
+5,Brescia,Italy,Injection carbon,1,,14500,t,2700,kg CO2e/t,Illustrative process factors,IT,39150,no,,,,
+6,Brescia,Italy,"Diesel, mobile equipment",1,,410000,L,2.65,kg CO2e/L,Illustrative national factors,IT,1086.5,no,,,,
+7,Bergamo,Italy,"Diesel, mobile equipment",1,,120000,L,2.65,kg CO2e/L,Illustrative national factors,IT,318,no,,,,
+8,Brescia,Italy,Purchased electricity,2,location-based,520000,MWh,280,kg CO2e/MWh,Illustrative grid factors,IT,145600,no,,,,
+9,Brescia,Italy,"Purchased electricity, residual mix",2,market-based,520000,MWh,310,kg CO2e/MWh,Illustrative residual mix,IT,151200,no,,,,
+10,Bergamo,Italy,Purchased electricity,2,location-based,96000,MWh,280,kg CO2e/MWh,Illustrative grid factors,IT,26880,no,,,,
+11,Bergamo,Italy,"Purchased electricity, residual mix",2,market-based,96000,MWh,310,kg CO2e/MWh,Illustrative residual mix,IT,29760,no,,,,
+12,Brescia,Italy,Steel scrap from Italian dealers,3,3.1,620000,t,180,kg CO2e/t,Illustrative LCA database,IT,111600,no,,,,
+13,Brescia,Germany,Steel scrap from Germany,3,3.1,360000,t,190,kg CO2e/t,Illustrative LCA database,DE,68400,no,,,,
+14,Brescia,South Africa,Ferroalloys,3,3.1,14000,t,5200,kg CO2e/t,Illustrative LCA database,Global,72800,no,,,,
+15,Brescia,Italy,Refractories,3,3.1,18000,t,1100,kg CO2e/t,Illustrative LCA database,IT,19800,no,,,,
+16,Brescia,Italy,Upstream emissions of electricity,3,3.3,616000,MWh,50,kg CO2e/MWh,Illustrative grid factors,IT,30800,no,,,,
+17,Brescia,Italy,Upstream emissions of natural gas,3,3.3,12300000,m3,0.45,kg CO2e/m3,Illustrative national factors,IT,5535,no,,,,
+18,Brescia,Italy,Inbound road freight,3,3.4,410000000,tkm,0.062,kg CO2e/tkm,Illustrative transport factors,IT,25420,no,,,,
+19,Brescia,Italy,EAF dust treatment,3,3.5,21000,t,150,kg CO2e/t,Illustrative waste factors,IT,3150,no,,,,
+20,Bergamo,Italy,Slag to landfill,3,3.5,9000,t,20,kg CO2e/t,Illustrative waste factors,IT,180,no,,,,
+21,Brescia,Italy,Business flights,3,3.6,1900000,pkm,0.15,kg CO2e/pkm,Illustrative transport factors,IT,285,no,,,,
+22,Brescia,Italy,Employee commuting,3,3.7,6000000,pkm,0.12,kg CO2e/pkm,Illustrative transport factors,IT,720,no,,,,
+23,Bergamo,Italy,Employee commuting,3,3.7,2200000,pkm,0.12,kg CO2e/pkm,Illustrative transport factors,IT,264,no,,,,
+24,All,,Upstream leased assets,3,3.8,,,,,,,,,,,,No leased assets outside Scope 1 and 2
+25,Brescia,Italy,Outbound freight paid by the company,3,3.9,290000000,tkm,0.062,kg CO2e/tkm,Illustrative transport factors,IT,17980,no,,,,
+26,All,,Processing of sold products,3,3.10,,,,,,,,,,,,Customers' further processing cannot be quantified yet; to be reviewed next year
+27,All,,Use of sold products,3,3.11,,,,,,,,,,,,Steel products have no direct use-phase emissions
+28,Brescia,Italy,End-of-life treatment of sold products,3,3.12,850000,t,30,kg CO2e/t,Illustrative waste factors,IT,25500,no,,,,
+29,All,,Downstream leased assets,3,3.13,,,,,,,,,,,,The company leases nothing to others
+30,All,,Franchises,3,3.14,,,,,,,,,,,,The company has no franchises
+31,All,,Investments,3,3.15,,,,,,,,,,,,The company holds no investments

@@ -1,0 +1,33 @@
+row_id,site,activity_country,description,scope,category,amount,unit,ef_value,ef_unit,ef_source,ef_region,tco2e,verified,verifier,verification_standard,verification_date,note
+1,Salzburg,Austria,"Natural gas, remelting and casting furnaces",1,,42000,MWh,201,kg CO2e/MWh,Illustrative national factors,AT,8442,yes,Example Assurance (fictional),ISO 14064-3,2026-03-20,
+2,Linz,Austria,"Natural gas, extrusion press heating",1,,9800,MWh,201,kg CO2e/MWh,Illustrative national factors,AT,1969.8,no,,,,
+3,Salzburg,Austria,"Diesel, forklifts",1,,61000,L,2.65,kg CO2e/L,Illustrative national factors,AT,161.65,no,,,,
+4,Linz,Austria,"Diesel, forklifts",1,,18000,L,2.65,kg CO2e/L,Illustrative national factors,AT,47.7,no,,,,
+5,Salzburg,Austria,"Company cars, petrol",1,,12000,L,2.31,kg CO2e/L,Illustrative national factors,AT,27.72,no,,,,
+6,Salzburg,Austria,Purchased electricity,2,location-based,118000,MWh,90,kg CO2e/MWh,Illustrative grid factors,AT,10620,no,,,,
+7,Salzburg,Austria,"Purchased electricity, hydropower contract",2,market-based,118000,MWh,40,kg CO2e/MWh,Illustrative supplier declaration,AT,4720,yes,Example Assurance (fictional),ISO 14064-3,2026-03-20,
+8,Linz,Austria,Purchased electricity,2,location-based,31000,MWh,90,kg CO2e/MWh,Illustrative grid factors,EU,2790,no,,,,
+9,Linz,Austria,"Purchased electricity, hydropower contract",2,market-based,31000,MWh,40,kg CO2e/MWh,Illustrative supplier declaration,AT,1240,no,,,,
+10,Linz,Austria,District heat,2,location-based,5200,MWh,110,kg CO2e/MWh,Illustrative heat factors,AT,572,no,,,,
+11,Salzburg,Norway,Primary aluminium ingot,3,3.1,30000,t,6000,kg CO2e/t,Illustrative LCA database,NO,180,no,,,,
+12,Salzburg,Germany,Recycled aluminium scrap,3,3.1,52000,t,500,kg CO2e/t,Illustrative LCA database,DE,26000,no,,,,
+13,Linz,China,Silicon and alloying metals,3,3.1,1200,t,9000,kg CO2e/t,Illustrative LCA database,AT,10800,no,,,,
+14,Linz,Austria,Packaging materials,3,3.1,850,t,900,kg CO2e/t,Illustrative LCA database,AT,765,no,,,,
+15,Salzburg,Austria,New casting line,3,3.2,4500000,EUR,0.35,kg CO2e/EUR,Illustrative spend factors,AT,1575,no,,,,
+16,Salzburg,Austria,Upstream emissions of electricity,3,3.3,118000,MWh,18,kg CO2e/MWh,Illustrative grid factors,AT,2124,no,,,,
+17,Linz,Austria,Upstream emissions of electricity,3,3.3,31000,MWh,18,kg CO2e/MWh,Illustrative grid factors,AT,558,no,,,,
+18,Salzburg,Austria,Upstream emissions of natural gas,3,3.3,51800,MWh,40,kg CO2e/MWh,Illustrative national factors,AT,2072,no,,,,
+19,Salzburg,Austria,Inbound road and rail freight,3,3.4,24000000,tkm,0.062,kg CO2e/tkm,Illustrative transport factors,AT,1488,no,,,,
+20,Salzburg,Austria,Dross recycling,3,3.5,2400,t,120,kg CO2e/t,,AT,288,no,,,,
+21,Linz,Austria,Mixed commercial waste,3,3.5,420,t,450,kg CO2e/t,Illustrative waste factors,AT,189,no,,,,
+22,Salzburg,Austria,Business flights,3,3.6,2400000,pkm,0.15,kg CO2e/pkm,Illustrative transport factors,AT,360,no,,,,
+23,Salzburg,Austria,Employee commuting,3,3.7,2700000,pkm,0.12,kg CO2e/pkm,Illustrative transport factors,AT,324,no,,,,
+24,Linz,Austria,Employee commuting,3,3.7,1400000,pkm,0.12,kg CO2e/pkm,Illustrative transport factors,AT,168,no,,,,
+25,Linz,Austria,"Employee commuting (HR export, second copy)",3,3.7,1400000,pkm,0.12,kg CO2e/pkm,Illustrative transport factors,AT,168,no,,,,
+26,All,,Upstream leased assets,3,3.8,,,,,,,,,,,,No leased assets outside Scope 1 and 2
+27,Salzburg,Austria,Outbound freight paid by the company,3,3.9,61000000,tkm,0.062,kg CO2e/tkm,Illustrative transport factors,AT,3782,no,,,,
+28,All,,Use of sold products,3,3.11,,,,,,,,,,,,Aluminium semi-products have no direct use-phase emissions
+29,Salzburg,Austria,End-of-life treatment of sold products,3,3.12,88000,t,15,kg CO2e/t,Illustrative waste factors,AT,1320,no,,,,
+30,All,,Downstream leased assets,3,3.13,,,,,,,,,,,,The company leases nothing to others
+31,All,,Franchises,3,3.14,,,,,,,,,,,,The company has no franchises
+32,All,,Investments,3,3.15,,,,,,,,,,,,The company holds no investments

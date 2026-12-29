@@ -68,4 +68,14 @@ node --test
 | `rules.js` | The 8 rules and the total |
 | `app.js` | Interface |
 | `sample-data.js` | Fictional sample |
-| `tests/` | Automated tests and a clean version of the sample |
+| `tests/` | Automated tests, a clean version of the sample and three industry data sets |
+
+## Test data sets
+
+Besides the sample, `tests/` holds three fictional industry files you can also load through the upload box. Companies, numbers and emission factors are invented and illustrative. Each file has errors planted on purpose, and `tests/datasets.test.js` checks that exactly these are found.
+
+| File | Company type | Planted errors |
+|---|---|---|
+| `aluminium-austria.csv` | Aluminium remelting and extrusion, Austria | 1,000x too low (primary ingot), EU factor for Scope 2 electricity, China-made input with an Austrian factor, missing source, duplicate row, missing category 3.10 |
+| `steel-italy.csv` | Electric arc furnace steel, Italy | Unit mismatch (kg with a per-m3 factor), wrong calculation (market-based electricity), verified without standard, global factor (low), missing category 3.2 |
+| `copper-rod-norway.csv` | Copper rod, Norway | Wrong calculation (propane), 1,000x too high (copper cathode), EU factor for Norway (an EEA country, not an EU member), missing source, duplicate row, missing category 3.6 |
