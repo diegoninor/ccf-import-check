@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- The page may not send requests or submit forms: the uploaded file cannot leave. -->
+  <meta http-equiv="Content-Security-Policy" content="connect-src 'none'; form-action 'none'">
+  <title>CCF Import Checker</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <h1>CCF Import Checker</h1>
+    <p>Finds errors in carbon footprint data before it is imported.</p>
+  </header>
+
+  <main>
+    <section aria-label="Load a file">
+      <label id="drop" for="file">
+        <strong>Drop a CSV file here</strong>
+        <span>or click to choose one</span>
+        <input type="file" id="file" accept=".csv,text/csv">
+      </label>
+      <div class="actions">
+        <button type="button" id="load-sample">Load sample data</button>
+        <button type="button" id="template">Download CSV template</button>
+        <span class="privacy">Your file stays in your browser.</span>
+      </div>
+      <noscript><p class="notice">This tool needs JavaScript to read your file.</p></noscript>
+
+      <div id="error" class="notice" role="alert" hidden>
+        <p id="error-text"></p>
+        <div id="format-choice" class="actions" hidden>
+          <button type="button" data-format="de">German (1.234,56)</button>
+          <button type="button" data-format="en">English (1,234.56)</button>
+        </div>
+      </div>
+    </section>
+
+    <div id="results" hidden>
+      <section aria-labelledby="summary-title">
+        <h2 id="summary-title">Summary</h2>
+        <p id="source" class="notice"></p>
+        <dl id="summary"></dl>
+        <p class="small">The total is the reported <code>tco2e</code> as written in the file, errors included. Excluded rows are left out, and where a site has both Scope 2 methods only market-based is counted.</p>
+        <p id="verdict" class="verdict" hidden></p>
+      </section>
+
+      <section id="problems-block" aria-labelledby="problems-title" hidden>
+        <h2 id="problems-title">Could not be checked</h2>
+        <p class="small">These cells could not be read, so some rules did not run on these rows.</p>
+        <ul id="problems"></ul>
+      </section>
+
+      <section id="findings-block" aria-labelledby="findings-title">
+        <h2 id="findings-title">Findings</h2>
+        <div id="filters" class="actions" role="group" aria-label="Filter by rule group"></div>
+        <p class="small">Largest tCO2e first. For calculation errors (rules 2 and 3) the figure is the gap between the recalculated and the reported value; otherwise it is the row's reported value.</p>
+        <table>
+          <thead>
+            <tr><th>Severity</th><th>Row</th><th>Rule</th><th>What is wrong</th><th>Suggested fix</th><th class="right">tCO2e affected</th></tr>
+          </thead>
+          <tbody id="findings"></tbody>
+        </table>
+        <p id="no-findings" class="small" hidden></p>
+      </section>
+
+      <section id="missing-block" aria-labelledby="missing-title" hidden>
+        <h2 id="missing-title">Missing Scope 3 categories</h2>
+        <p class="small">No data and no exclusion reason. The emissions are unknown, which is not the same as zero.</p>
+        <ul id="missing"></ul>
+      </section>
+    </div>
+
+    <section aria-labelledby="method-title">
+      <h2 id="method-title">Method</h2>
+      <h3>Accuracy</h3>
+      <dl class="method">
+        <dt>1. Unit mismatch</dt><dd>The activity unit and the factor unit cannot be converted into each other (litres with kg CO2e/kg). kWh/MWh or kg/t are converted. <em>Principle: a result is only meaningful if activity data and factor describe the same quantity.</em></dd>
+        <dt>2. Wrong calculation</dt><dd>Amount x factor differs from <code>tco2e</code> by more than 1% of the recalculated value. <em>Principle: reported figures must be reproducible from their inputs.</em></dd>
+        <dt>3. 1,000x error</dt><dd>The reported result is 900 to 1,100 times too high or too low, typically a kg/t or kWh/MWh mix-up. Reported instead of rule 2. <em>Principle: accuracy; one such error can outweigh every other row.</em></dd>
+        <dt>4. Possible duplicate</dt><dd>Same site, scope, category, amount and unit. <em>Principle: no double counting.</em></dd>
+      </dl>
+      <h3>Representativeness</h3>
+      <dl class="method">
+        <dt>5. Wrong region</dt><dd>The factor's region does not match the country of the activity (for purchased goods, where the supplier produces). "EU" is accepted for EU countries, except in Scope 2. Global factors are low severity. <em>Principle: geographical representativeness of the data.</em></dd>
+      </dl>
+      <h3>Completeness</h3>
+      <dl class="method">
+        <dt>6. Missing category</dt><dd>One of the 15 Scope 3 categories has neither data nor an exclusion reason. Checked for the company as a whole. <em>Principle: completeness; exclusions are disclosed and justified.</em></dd>
+      </dl>
+      <h3>Reliability</h3>
+      <dl class="method">
+        <dt>7. No source</dt><dd><code>ef_source</code> is empty. <em>Principle: transparency; every factor can be traced.</em></dd>
+        <dt>8. Verified without proof</dt><dd>Marked as verified, but verifier, standard or date is missing. <em>Principle: reliability; a claim of verification needs evidence.</em></dd>
+      </dl>
+      <p class="disclaimer">Checks based on the GHG Protocol's accounting principles and data quality indicators. Thresholds are the author's own. This is not a verification and is not endorsed by the GHG Protocol.</p>
+    </section>
+  </main>
+
+  <footer>
+    <p>Built by Diego Niño</p>
+    <!-- Replace each "#" with your profile address and remove "(add link)". -->
+    <p><a href="#">LinkedIn (add link)</a> · <a href="#">GitHub (add link)</a></p>
+  </footer>
+
+  <script src="parse.js"></script>
+  <script src="rules.js"></script>
+  <script src="sample-data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
