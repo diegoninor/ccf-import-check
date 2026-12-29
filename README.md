@@ -72,12 +72,10 @@ node --test
 
 ## Publish on GitHub Pages
 
-1. Sign in at github.com and choose **New repository**. Name it, for example, `ccf-import-checker`, set it to **Public**, and do not add a README.
+1. Sign in at github.com and choose **New repository**. Name it, for example, `ccf-import-check`, set it to **Public**, and do not add a README.
 2. On the new repository's page, click **uploading an existing file**.
 3. Drag in `index.html`, `styles.css`, `parse.js`, `rules.js`, `app.js`, `sample-data.js`, `README.md` and the `tests` folder. Click **Commit changes**.
 4. Open **Settings > Pages**.
 5. Under **Build and deployment**, set Source to **Deploy from a branch**, branch **main**, folder **/ (root)**. Click **Save**.
-6. Wait a minute or two and reload. The address appears at the top of the Pages screen: `https://<your-username>.github.io/ccf-import-checker/`.
+6. Wait a minute or two and reload. The address appears at the top of the Pages screen: `https://diegoninor.github.io/ccf-import-check/`.
 7. Open it and check that the sample results appear.
-
-Before sharing the link, replace the two `#` links in the footer of `index.html` with your LinkedIn and GitHub addresses.
